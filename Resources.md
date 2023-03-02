@@ -1,21 +1,21 @@
 # CMS
 
-[Keystone](https://keystonejs.com/)
+- [Keystone](https://keystonejs.com/)
 
 
 # Accessability
 
-[BrowserStack](https://www.browserstack.com/) Check how the website looks on different browsers
-[Is your webpage mobile friendly](https://search.google.com/test/mobile-friendly) Google own mobile acessabilty checker
+- [BrowserStack](https://www.browserstack.com/) Check how the website looks on different browsers
+- [Is your webpage mobile friendly](https://search.google.com/test/mobile-friendly) Google own mobile acessabilty checker
 
 # Booking system
 
-[SimplyBook](https://simplybook.me/en/)
-[Setmore](https://www.setmore.com/) Free booking system with Facebook intergration
+- [SimplyBook](https://simplybook.me/en/)
+- [Setmore](https://www.setmore.com/) Free booking system with Facebook intergration
 
 # Generators
 
-[Business Name Generator](https://business-name-generators.com/generator.php?gen=business-name-generator) 
+- [Business Name Generator](https://business-name-generators.com/generator.php?gen=business-name-generator) 
 
 # Embed Iframes Generator
 
