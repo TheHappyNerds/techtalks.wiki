@@ -35,10 +35,6 @@
 # Cool Javascript Plugins
 
 - [TwentyTwenty](https://zurb.com/playground/twentytwenty) 
-	- Interactive image that you drag to the left to se the image behind
-	-# Cool Javascript Plugins
-
-- [TwentyTwenty](https://zurb.com/playground/twentytwenty) 
 	- Interactible image that you drag to the left to se the image behind
 	- ![chrome_LbBB2d0HFG](https://user-images.githubusercontent.com/94358555/222303417-ae50fc66-13f8-445f-89fa-d340f0d1b884.gif)
 
